@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>وزارة الداخلية | تأشيرات الدخول لغاية العمل</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Tajawal', Times New Roman;
+            background-color: #f7fafc;
+        }
+        .header-brand-color {
+            color: #871619;
+        }
+        .btn-status-color {
+            background-color: #38a169;
+            cursor: default;
+            pointer-events: none;
+        }
+        .btn-status-color:hover {
+            background-color: #38a169;
+        }
+        .card {
+            border: 1px solid #e2e8f0;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            background-color: white;
+        }
+        .form-input-readonly {
+            border: 1px solid #cbd5e0;
+            border-radius: 0.375rem;
+            padding: 0.75rem 1rem;
+            width: 100%;
+            background-color: #f0f4f8;
+            color: #1a202c;
+            font-weight: 700;
+            cursor: default;
+        }
+        .form-input-readonly:focus {
+            outline: none;
+            border-color: #cbd5e0;
+            box-shadow: none;
+        }
+        .form-label {
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+        #image-preview {
+            width: 150px;
+            height: 150px;
+            border: 2px solid #871619;
+            border-radius: 0.375rem;
+            background-color: #f7fafc;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: default;
+            position: relative;
+        }
+        #image-preview.with-image::before,
+        #image-preview.with-image::after {
+            content: none !important; 
+        }
+
+        .moi-logo {
+            height: 7rem;
+            width: 7rem;
+        }
+        .nav-link {
+            transition: color 0.2s, background-color 0.2s;
+        }
+        .nav-link:hover {
+            color: #6d1214;
+            background-color: #f0f4f8;
+            border-radius: 0.375rem;
+        }
+        .social-icon {
+            color: #871619;
+            transition: color 0.2s;
+        }
+        .social-icon:hover {
+            color: #6d1214;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <header class="bg-white shadow-lg border-b border-gray-200 sticky top-0 z-10">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="h-24 flex items-center justify-between">
+                <div class="flex items-center space-x-4 rtl:space-x-reverse">
+                    <img src="https://eservices.moi.gov.jo/MOI_EVISA/Images/buttons/moi-logo.svg" alt="شعار وزارة الداخلية" class="moi-logo">
+                    <div>
+                        <p class="text-xl font-extrabold header-brand-color" data-lang-key="headerTitle1">المملكة الأردنية الهاشمية</p>
+                        <p class="text-xl font-extrabold text-gray-800" data-lang-key="headerTitle2">موقع الخدمات الإلكترونية لوزارة الداخلية</p>
+                    </div>
+                </div>
+                <div        
+                  <a href="#" id="lang-switcher" class="flex items-center space-x-2 rtl:space-x-reverse text-base font-bold header-brand-color hover:underline">
+                        <i class="fas fa-globe text-lg"></i>
+                        <span data-lang-key="langSwitch">English</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <nav class="bg-gray-50 border-t border-gray-200 shadow-md">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-wrap justify-center md:justify-start space-x-4 rtl:space-x-reverse py-3">
+                    <a href="https://moi.gov.jo" target="_blank" class="text-gray-700 font-medium px-3 py-2 nav-link" data-lang-key="navMoiSite">موقع الوزارة</a>
+                    <a href="https://moi.gov.jo/AboutUs" target="_blank" class="text-gray-700 font-medium px-3 py-2 nav-link" data-lang-key="navAbout">عن الوزارة</a>
+                    <a href="https://moi.gov.jo/Legislation" target="_blank" class="text-gray-700 font-medium px-3 py-2 nav-link" data-lang-key="navLegislation">التشريعات</a>
+                    <a href="https://moi.gov.jo/InformationCenter" target="_blank" class="text-gray-700 font-medium px-3 py-2 nav-link" data-lang-key="navInfoCenter">مركز المعلومات</a>
+                    <a href="https://moi.gov.jo/ContactUs" target="_blank" class="text-gray-700 font-medium px-3 py-2 nav-link" data-lang-key="navContact">اتصل بنا</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+        <div class="max-w-4xl mx-auto">
+            
+            <div class="text-center mb-8">
+                <h1 class="text-3xl md:text-4xl font-bold text-gray-800" data-lang-key="formMainTitle">طلب تأشيرة دخول</h1>
+                <p class="text-xl font-semibold header-brand-color mt-2" data-lang-key="formSubTitle">لغاية العمل</p>
+            </div>
+
+            <div class="card p-6 md:p-8">
+                <div class="bg-yellow-100 border-r-4 border-yellow-500 text-yellow-700 p-4 mb-6" role="alert">
+                    <p class="font-bold" data-lang-key="statusTitle">حالة الطلب:</p>
+                    <p data-lang-key="statusMessage">الطلب قيد العمل. سيتم إعلامك فور صدور القرار.</p>
+                </div>
+                <form action="#" method="POST" onsubmit="return false;">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-12 items-start">
+                          </div>
+
+                        <div class="md:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div>
+                                <label for="full-name" class="form-label" data-lang-key="fullNameLabel">الاسم الكامل (كما في جواز السفر)</label>
+                                <input type="text" id="full-name" name="full-name" class="form-input-readonly" value="MD -ERSHADUL" readonly>
+                            </div>
+                            <div>
+                                <label for="nationality" class="form-label" data-lang-key="nationalityLabel">الجنسية</label>
+                                <input type="text" id="nationality" name="nationality" class="form-input-readonly" value="بنغلادش" readonly>
+                            </div>
+                            <div>
+                                <label for="passport-number" class="form-label" data-lang-key="passportNumLabel">رقم جواز السفر</label>
+                                <input type="text" id="passport-number" name="passport-number" class="form-input-readonly" value="A20263864" readonly>
+                            </div>
+                            <div>
+                                <label for="employer-name" class="form-label" data-lang-key="employerNameLabel">اسم جهة العمل</label>
+                                <input type="text" id="employer-name" name="employer-name" class="form-input-readonly" value="شركة صناعة التعليب" readonly>
+                            </div>
+                            <div>
+                                <label for="approval-number" class="form-label" data-lang-key="approvalNumLabel">رقم الموافقة</label>
+                                <input type="text" id="approval-number" name="approval-number" class="form-input-readonly" value="AZR05-HJFV-2025DRS" readonly>
+                            </div>
+                             <div>
+                                <label for="visa-type" class="form-label" data-lang-key="visaTypeLabel">نوع التأشيرة</label>
+                                <input type="text" id="visa-type" name="visa-type" class="form-input-readonly" value="عمل - دخول مرة واحدة" readonly>
+                            </div>
+                            <div>
+                                <label for="issue-date" class="form-label" data-lang-key="issueDateLabel">تاريخ الإصدار</label>
+                                <input type="text" id="issue-date" name="issue-date" class="form-input-readonly" value="2025/10/08" readonly>
+                            </div>
+                            <div>
+                                <label for="validity" class="form-label" data-lang-key="validityLabel">مدة السريان</label>
+                                <input type="text" id="validity" name="validity" class="form-input-readonly" value="سنة واحدة" readonly>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-10 pt-6 border-t border-gray-200 flex justify-end">
+                        <button type="button" class="btn-status-color text-white font-bold py-3 px-8 rounded-lg shadow-md focus:outline-none" data-lang-key="submitButtonStatus">
+                            الطلب قيد العمل
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+    
+    <footer class="bg-white mt-12 border-t border-gray-200">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 text-center md:text-right border-b pb-6 mb-6">
+                
+                <div class="col-span-2 md:col-span-1 flex justify-center md:justify-start order-1 md:order-5 md:pr-4">
+                    <div class="flex space-x-4 rtl:space-x-reverse">
+                        <a href="https://www.facebook.com/moi.jo" target="_blank" class="social-icon text-3xl" aria-label="فيسبوك">
+                            <i class="fab fa-facebook-square"></i>
+                        </a>
+                        <a href="https://twitter.com/MOIGovJO" target="_blank" class="social-icon text-3xl" aria-label="تويتر">
+                            <i class="fab fa-twitter-square"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-span-2 md:col-span-1 order-2 md:order-1 text-right">
+                    <h3 class="font-bold text-lg mb-2 header-brand-color" data-lang-key="contactInfo">معلومات الاتصال</h3>
+                    <p class="text-gray-600 text-sm" data-lang-key="phone">هاتف: 962-6-5691141+</p>
+                    <p class="text-gray-600 text-sm" data-lang-key="email">بريد إلكتروني: info@moi.gov.jo</p>
+                </div>
+
+                <div class="order-3 text-right">
+                    <h3 class="font-bold text-lg mb-2 header-brand-color" data-lang-key="generalDirectory">الدليل العام</h3>
+                    <a href="#" class="text-gray-600 hover:text-red-800 text-sm block" data-lang-key="servicesGuide">دليل الخدمات</a>
+                    <a href="#" class="text-gray-600 hover:text-red-800 text-sm block" data-lang-key="faq">الأسئلة الشائعة</a>
+                    <a href="https://moi.gov.jo/FormsAndTemplates" target="_blank" class="text-gray-600 hover:text-red-800 text-sm block" data-lang-key="forms">النماذج والإجراءات</a>
+                </div>
+
+                <div class="order-4 text-right">
+                    <h3 class="font-bold text-lg mb-2 header-brand-color" data-lang-key="quickLinks">روابط سريعة</h3>
+                    <a href="https://moi.gov.jo/News" target="_blank" class="text-gray-600 hover:text-red-800 text-sm block" data-lang-key="news">الأخبار</a>
+                    <a href="https://moi.gov.jo/Eservices" target="_blank" class="text-gray-600 hover:text-red-800 text-sm block" data-lang-key="eServices">الخدمات الإلكترونية</a>
+                    <a href="https://moi.gov.jo/Sitemap" target="_blank" class="text-gray-600 hover:text-red-800 text-sm block" data-lang-key="siteMap">خريطة الموقع</a>
+                </div>
+
+                <div class="col-span-2 lg:col-span-1 order-5 md:order-4 text-right">
+                    <h3 class="font-bold text-lg mb-2 header-brand-color" data-lang-key="location">الموقع الجغرافي</h3>
+                    <p class="text-gray-600 mb-4 text-sm" data-lang-key="address">شارع طه حسين، عمان، الأردن</p>
+                    
+                    <div class="rounded-lg overflow-hidden shadow-md">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3386.4443105747657!2d35.91899131518175!3d31.97042838123287!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151b5fb312f205a1%3A0x86733230873a216!2sMinistry%20of%20Interior!5e0!3m2!1sen!2sjo!4v1620000000000!5m2!1sen!2sjo" 
+                            width="100%" 
+                            height="200" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pt-2 text-center text-gray-600">
+                <p data-lang-key="copyright">© 2025 جميع الحقوق محفوظة لوزارة الداخلية.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Language Toggle Script (Updated with new keys)
+        const langSwitcher = document.getElementById('lang-switcher');
+        
+        // References to new static/read-only fields
+        const fullNameInput = document.getElementById('full-name');
+        const nationalityInput = document.getElementById('nationality');
+        const employerNameInput = document.getElementById('employer-name');
+        const visaTypeInput = document.getElementById('visa-type');
+        const validityInput = document.getElementById('validity');
+        const statusButton = document.querySelector('[data-lang-key="submitButtonStatus"]');
+
+        const translations = {
+            en: {
+                pageTitle: "Ministry of Interior | Work Visas", headerTitle1: "The Hashemite Kingdom of Jordan", headerTitle2: "Ministry of Interior E-Services Site", langSwitch: "عربي", formMainTitle: "Visa Application", formSubTitle: "For Work Purposes", passportPhotoLabel: "Passport Photo", fullNameLabel: "Full Name (as in passport)", nationalityLabel: "Nationality", passportNumLabel: "Passport Number", visaTypeLabel: "Visa Type", issueDateLabel: "Issue Date", validityLabel: "Validity Period", employerNameLabel: "Employer Name", approvalNumLabel: "Approval Number", 
+                
+                statusTitle: "Application Status:",
+                statusMessage: "Application is in progress. You will be notified once a decision is made.",
+                submitButtonStatus: "Application In Progress",
+
+                navMoiSite: "Ministry Website", navAbout: "About the Ministry", navLegislation: "Legislation", navInfoCenter: "Information Center", navContact: "Contact Us",
+                
+                contactInfo: "Contact Information", phone: "Phone: +962-6-5691141", email: "Email: info@moi.gov.jo", generalDirectory: "General Directory", servicesGuide: "Services Guide", faq: "FAQ", quickLinks: "Quick Links", forms: "Forms & Procedures", news: "News", eServices: "E-Services", siteMap: "Site Map", location: "Geographical Location", address: "Taha Hussein St, Amman, Jordan", copyright: "© 2025 All rights reserved for the Ministry of Interior.", 
+                
+                // Data for read-only fields
+                fullNameValue: "MD -ERSHADUL", nationalityValue: "Bangladesh", employerValue: "Canning Industry Company", visaTypeValue: "Work - Single Entry", validityValue: "1 Year", issueDateValue: "2025-10-08", approvalNumValue: "AZR05-H;J,FV-2025DRS"
+            },
+            ar: {
+                pageTitle: "وزارة الداخلية | تأشيرات الدخول لغاية العمل", headerTitle1: "المملكة الأردنية الهاشمية", headerTitle2: "موقع الخدمات الإلكترونية لوزارة الداخلية", langSwitch: "English", formMainTitle: "طلب تأشيرة دخول", formSubTitle: "لغاية العمل", passportPhotoLabel: "صورة جواز السفر", fullNameLabel: "الاسم الكامل (كما في جواز السفر)", nationalityLabel: "الجنسية", passportNumLabel: "رقم جواز السفر", visaTypeLabel: "نوع التأشيرة", issueDateLabel: "تاريخ الإصدار", validityLabel: "مدة السريان", employerNameLabel: "اسم جهة العمل", approvalNumLabel: "رقم الموافقة", 
+                
+                statusTitle: "حالة الطلب:",
+                statusMessage: "الطلب قيد العمل. سيتم إعلامك فور صدور القرار.",
+                submitButtonStatus: "الطلب قيد العمل",
+                
+                navMoiSite: "موقع الوزارة", navAbout: "عن الوزارة", navLegislation: "التشريعات", navInfoCenter: "مركز المعلومات", navContact: "اتصل بنا",
+
+                contactInfo: "معلومات الاتصال", phone: "هاتف: 962-6-5691141+", email: "بريد إلكتروني: info@moi.gov.jo", generalDirectory: "الدليل العام", servicesGuide: "دليل الخدمات", faq: "الأسئلة الشائعة", quickLinks: "روابط سريعة", forms: "النماذج والإجراءات", news: "الأخبار", eServices: "الخدمات الإلكترونية", siteMap: "خريطة الموقع", location: "الموقع الجغرافي", address: "شارع طه حسين، عمان، الأردن", copyright: "© 2025 جميع الحقوق محفوظة لوزارة الداخلية.",
+                
+                // Data for read-only fields
+                fullNameValue: "MD -ERSHADUL", nationalityValue: "بنغلادش", employerValue: "شركة صناعة التعليب", visaTypeValue: "عمل - دخول مرة واحدة", validityValue: "سنة واحدة", issueDateValue: "2025-10-08", approvalNumValue: "AZR05-H;J,FV-2025DRS"
+            }
+        };
+
+        let currentLang = 'ar';
+
+        langSwitcher.addEventListener('click', (e) => {
+            e.preventDefault();
+            currentLang = currentLang === 'ar' ? 'en' : 'ar';
+            updateContent();
+        });
+
+        function updateContent() {
+            const langData = translations[currentLang];
+            document.documentElement.lang = currentLang;
+            document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+            document.title = langData.pageTitle;
+
+            document.querySelectorAll('[data-lang-key]').forEach(el => {
+                const key = el.dataset.langKey;
+                if (langData[key]) {
+                    el.textContent = langData[key];
+                }
+            });
+
+            // Update read-only field values
+            fullNameInput.value = langData.fullNameValue;
+            nationalityInput.value = langData.nationalityValue;
+            employerNameInput.value = langData.employerValue;
+            visaTypeInput.value = langData.visaTypeValue;
+            validityInput.value = langData.validityValue;
+            document.getElementById('issue-date').value = langData.issueDateValue;
+            document.getElementById('passport-number').value = 'A20263864';
+            document.getElementById('approval-number').value = langData.approvalNumValue;
+            statusButton.textContent = langData.submitButtonStatus;
+        }
+        
+        // Initial load
+        document.addEventListener('DOMContentLoaded', () => {
+             // Set the initial image for the passport photo
+            const imagePreview = document.getElementById('image-preview');
+            imagePreview.innerHTML = '';
+            // Update content to ensure all AR values are correctly loaded
+            updateContent();
+        });
+
+    </script>
+
+</body>
+</html>
